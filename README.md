@@ -33,7 +33,7 @@ The dataset of instructions used in the paper's experiments is as follows:
 1. Create a Conda Environment with Python 3.11
 
     ```bash
-    conda crate -n ipcgrl python=3.11
+    conda create -n ipcgrl python=3.11
     conda activate ipcgrl
     ```
 
